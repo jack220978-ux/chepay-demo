@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ЧЕПАЙ – снеки и напитки с народным характером</title>
+<meta name="description" content="ЧЕПАЙ – новый бренд снеков и напитков. Чипсы, мясные снеки, напиток и травяной сбор в фирменной упаковке со знаком «Единство и Согласие». Заказ – простая форма без регистрации.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ЧЕПАЙ">
+<meta property="og:title" content="ЧЕПАЙ – снеки и напитки с народным характером">
+<meta property="og:description" content="Чипсы, мясные снеки, напиток и травяной сбор. Понятно, честно, заказ за минуту.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23f0e7d7%27/%3E%3Cpath d=%27M16 5l8 8-8 8-8-8z%27 fill=%27none%27 stroke=%27%23a3261f%27 stroke-width=%272.6%27/%3E%3Cpath d=%27M16 11l4 4-4 4-4-4z%27 fill=%27%23a3261f%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/main.css">
+</head>
+<body>
+
+<header class="bar" id="bar">
+  <a class="bar__brand" href="#top" aria-label="ЧЕПАЙ – на первый экран">
+    <svg class="bar__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l9 9-9 9-9-9z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 9.5l5 5-5 5-5-5z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16 14.2l1.8 1.8-1.8 1.8-1.8-1.8z" fill="currentColor"/></svg>
+    <span>ЧЕПАЙ</span>
+  </a>
+  <nav class="bar__nav" aria-label="Разделы">
+    <a href="#simvol">Символ</a>
+    <a href="#linejka">Линейка</a>
+    <a href="#zakaz">Как заказать</a>
+  </nav>
+  <a class="btn btn--sm" href="#zakaz">Заказать</a>
+</header>
+
+<main id="top">
+
+  <!-- 1 · HERO: 3D-тубус, чипсы в полёте, большая типографика -->
+  <section class="hero" id="hero">
+    <p class="demo-for" id="demoFor" hidden><img id="demoForImg" src="assets/zakazchik.jpg" alt="" width="40" height="40"><span>Демо для <b>Вадима</b> · по заказу «Создание сайта для нового бренда»</span></p>
+    <h1 class="hero__title" aria-label="ЧЕПАЙ"><span>ЧЕ</span><span>ПАЙ</span></h1>
+    <canvas id="scene3d" aria-hidden="true"></canvas>
+    <div class="hero__bottom">
+      <p class="hero__tag">Снеки и напитки<br>с народным характером</p>
+      <div class="hero__cta">
+        <a class="btn" href="#zakaz">Заказать</a>
+        <a class="hero__more" href="#simvol">что за знак на упаковке</a>
+      </div>
+    </div>
+    <div class="ribbon" aria-hidden="true"><div class="ribbon__in" id="ribbonIn"></div></div>
+  </section>
+
+  <!-- 2 · СИМВОЛ -->
+  <section class="simvol" id="simvol">
+    <div class="wrap simvol__grid">
+      <figure class="simvol__fig rise">
+        <img src="assets/concept-unity.webp" alt="Знак ЧЕПАЙ – орнамент «Единство и Согласие»: красный переплетённый ромб на крафтовом фоне" width="1200" height="675" loading="lazy" decoding="async">
+      </figure>
+      <div class="simvol__copy">
+        <p class="label rise">Символ бренда</p>
+        <h2 class="rise">Один знак –<br>и всё понятно</h2>
+        <p class="lead rise">В основе знака – орнамент <b>«Единство и Согласие»</b>: он объединяет людей, традиции и будущее. Крафт, красный и чёрный – без глянца и лишних слов.</p>
+        <ul class="facts">
+          <li class="rise"><b>Честно</b><span>что внутри – то и на упаковке</span></li>
+          <li class="rise"><b>По-домашнему</b><span>вкус как у бабушкиных заготовок</span></li>
+          <li class="rise"><b>Своё</b><span>знакомый орнамент, а не чужой глянец</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · ЛИНЕЙКА -->
+  <section class="linejka" id="linejka">
+    <div class="wrap">
+      <p class="label rise">Продукция</p>
+      <h2 class="rise">Линейка ЧЕПАЙ</h2>
+      <p class="lead rise">Четыре позиции на старте. Цену и наличие подтверждаем при заказе.</p>
+      <div class="linejka__grid">
+        <figure class="linejka__hero rise">
+          <img src="assets/pack-all.webp" alt="Линейка ЧЕПАЙ: пачка чипсов, бутылка и банка напитка, упаковка мясных снеков" width="1400" height="933" loading="lazy" decoding="async">
+          <figcaption>Вся линейка в одном стиле</figcaption>
+        </figure>
+        <ul class="sku">
+          <li class="rise"><span class="sku__name">Чипсы ЧЕПАЙ</span><span class="sku__note">хрустящие, в крафтовой пачке</span><span class="sku__price">цена уточняйте</span></li>
+          <li class="rise"><span class="sku__name">Напиток ЧЕПАЙ</span><span class="sku__note">банка и бутылка, фирменная этикетка</span><span class="sku__price">цена уточняйте</span></li>
+          <li class="rise"><span class="sku__name">Мясные снеки</span><span class="sku__note">вяленое мясо в крафтовой упаковке</span><span class="sku__price">цена уточняйте</span></li>
+          <li class="rise"><span class="sku__name">Травяной сбор, тубус</span><span class="sku__note">подарочный тубус с орнаментом</span><span class="sku__price">цена уточняйте</span></li>
+        </ul>
+        <figure class="linejka__card rise">
+          <img src="assets/pack-close.webp" alt="Пачка чипсов ЧЕПАЙ и банка напитка крупным планом" width="1400" height="933" loading="lazy" decoding="async">
+          <figcaption>Чипсы и напиток</figcaption>
+        </figure>
+        <figure class="linejka__card rise">
+          <img src="assets/pack-tubus.webp" alt="Подарочный тубус ЧЕПАЙ с орнаментом и крафтовая коробка с биркой" width="1400" height="1050" loading="lazy" decoding="async">
+          <figcaption>Тубус и подарочная коробка</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · КАК ЗАКАЗАТЬ -->
+  <section class="zakaz" id="zakaz">
+    <div class="wrap zakaz__grid">
+      <div class="zakaz__copy">
+        <p class="label rise">Онлайн-заказ</p>
+        <h2 class="rise">Заказ за минуту,<br>без регистрации</h2>
+        <ol class="steps">
+          <li class="rise"><span>1</span><div><b>Выбираете позиции</b><p>Чипсы, напиток, мясные снеки или тубус – можно всё сразу.</p></div></li>
+          <li class="rise"><span>2</span><div><b>Оставляете имя и телефон</b><p>Без аккаунта и карт: только то, что нужно для связи.</p></div></li>
+          <li class="rise"><span>3</span><div><b>Подтверждаем и привозим</b><p>Перезваниваем, называем сумму и срок – до отправки, а не после.</p></div></li>
+        </ol>
+      </div>
+      <form class="form rise" id="orderForm" novalidate>
+        <p class="form__title">Заявка</p>
+        <label class="form__field"><span>Имя</span><input name="name" autocomplete="name" required placeholder="Как к вам обращаться"></label>
+        <label class="form__field"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+7"></label>
+        <label class="form__field"><span>Что заказываете</span>
+          <select name="sku">
+            <option>Чипсы ЧЕПАЙ</option>
+            <option>Напиток ЧЕПАЙ</option>
+            <option>Мясные снеки</option>
+            <option>Травяной сбор, тубус</option>
+            <option selected>Всё сразу</option>
+          </select>
+        </label>
+        <button class="btn btn--wide" type="submit">Отправить заявку</button>
+        <p class="form__demo">Демо-макет: заявка никуда не отправляется. На боевом сайте она уходит в мессенджер или на почту владельца.</p>
+        <div class="form__done" id="formDone" hidden>
+          <b>Заявка принята!</b>
+          <p>На боевом сайте здесь приходит подтверждение, а заявка улетает владельцу.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <span>ЧЕПАЙ · снеки и напитки</span>
+      <a href="tel:{{телефон}}">{{телефон}}</a>
+      <span class="foot__more">Знаком «Единство и Согласие» – людям, традициям и будущему</span>
+    </div>
+  </footer>
+
+</main>
+
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
